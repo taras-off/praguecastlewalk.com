@@ -1,0 +1,10 @@
+{
+  "name": "budacastleguide-com",
+  "compatibility_date": "2026-12-01",
+  // Static site: only the built output is served (sources, build.py and content/ stay private)
+  "assets": {
+    "directory": "./public",
+    "html_handling": "auto-trailing-slash",
+    "not_found_handling": "404-page"
+  }
+}
