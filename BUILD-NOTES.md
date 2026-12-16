@@ -10,3 +10,9 @@
 - Images: praguet1/praguet2 promo photos from touringbee.com media (our own product images).
 - QA: `python3 tools/qa.py public` before every push.
 - Analytics: GA4 via Cloudflare Zaraz on the zone — no code in the site.
+
+## Deployment (16 Dec 2026)
+- Cloudflare Worker `praguecastlewalk-com` (static assets from ./public), auto-deploys on push to main.
+- Zone praguecastlewalk.com on Cloudflare (NS nile/opal.ns.cloudflare.com set at Namecheap). Custom domains: praguecastlewalk.com, www.praguecastlewalk.com; redirect rule www → root (301).
+- Zaraz: GA4 G-VT08P699TS (shared network property), TB click events tag, consent modal in 8 languages — copied from budacastleguide.com.
+- Search Console: sc-domain:praguecastlewalk.com verified by DNS TXT; sitemap.xml submitted.
