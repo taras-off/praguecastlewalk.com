@@ -12,7 +12,7 @@ Two TouringBee products are sold on this site through the same Bókun channel:
   [text](#audio)  -> Prague Castle audio guide (praguet1, the main product)
   [text](#audio2) -> Prague Old Town audio walk (praguet2)
 """
-import re, os, json, glob, html, datetime
+import re, os, json, glob, html, datetime, sys
 import markdown
 from PIL import Image
 
@@ -647,3 +647,6 @@ def main():
 
 if __name__ == '__main__':
     main()
+    sys.path.insert(0, os.path.join(ROOT, 'tools'))
+    import bokun_links                 # links to our other guides open the Bókun window (22 Dec 2026)
+    bokun_links.run(PUB)
